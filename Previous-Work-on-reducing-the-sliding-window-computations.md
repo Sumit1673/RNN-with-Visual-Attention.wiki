@@ -14,9 +14,10 @@ position wrt to the ground-truth is formed.
      object.
   3. At last, a global estimate is made for the object location.
   4. The process involves comparing high-dimensional appearance descriptors between a test window y^t and hundreds of thousand training 
-     windows. We greatly reduce the cost of these comparisons by embedding the descriptors in a lower-dimensional Hamming space.
+     windows. We greatly reduce the cost of these comparisons by embedding the descriptors in a lower-dimensional Hamming space.``
 	
 **CONTEXT DRIVEN SEARCH:**
+
 
 	
 	
