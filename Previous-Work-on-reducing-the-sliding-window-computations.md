@@ -17,6 +17,9 @@ position wrt to the ground-truth is formed.
      windows. We greatly reduce the cost of these comparisons by embedding the descriptors in a lower-dimensional Hamming space.``
 	
 **CONTEXT DRIVEN SEARCH:**
+* A window at time t, W<sup>t</sup> = (x<sup>t</sup>, y<sup>t</sup>, s<sup>t</sup>), where, x, y is the location and s is the scale of the window.
+* Each window consists of *J* features. 
+### Search Policy
 
 
 	
