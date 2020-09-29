@@ -23,7 +23,7 @@ position wrt to the ground-truth is formed.
 
 * The search policy π<sup>_S_</sup> determines the choice of the next observation window given the observation history at time step t.
 * Next window, W<sup>t+1</sup> = π<sup>_S_</sup>(W<sup>1</sup> y<sup>1</sup>, ..., W<sup>t</sup> y<sup>t</sup>)
-* $$ W^{t+1} = π^S(w^1, y^1, . . . , w^t, y^t ) = arg max (M^t(w|w^1, y^1, . . . , w^t, y^t;Θ)) $$, where $M^t$ is the conditional distribution
+* $ W^{t+1} = π^S(w^1, y^1, . . . , w^t, y^t ) = arg max (M^t(w|w^1, y^1, . . . , w^t, y^t;Θ)) $, where $M^t$ is the conditional distribution
 
 	
 	
