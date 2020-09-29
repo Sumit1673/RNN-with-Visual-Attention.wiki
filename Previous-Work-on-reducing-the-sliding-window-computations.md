@@ -16,11 +16,14 @@ position wrt to the ground-truth is formed.
   4. The process involves comparing high-dimensional appearance descriptors between a test window y^t and hundreds of thousand training 
      windows. We greatly reduce the cost of these comparisons by embedding the descriptors in a lower-dimensional Hamming space.``
 	
-**CONTEXT DRIVEN SEARCH:**
+## **CONTEXT DRIVEN SEARCH:**
 * A window at time t, W<sup>t</sup> = (x<sup>t</sup>, y<sup>t</sup>, s<sup>t</sup>), where, x, y is the location and s is the scale of the window.
 * Each window consists of *J* features. 
-### Search Policy
+### **Search Policy**
 
+* The search policy π<sup>_S_</sup> determines the choice of the next observation window given the observation history at time step t.
+* Next window, W<sup>t+1</sup> = π<sup>_S_</sup>(W<sup>1</sup> y<sup>1</sup>, ..., W<sup>t</sup> y<sup>t</sup>)
+* $$ W^{t+1} = π^S(w^1, y^1, . . . , w^t, y^t ) = arg max (M^t(w|w^1, y^1, . . . , w^t, y^t;Θ)) $$, where $M^t$ is the conditional distribution
 
 	
 	
