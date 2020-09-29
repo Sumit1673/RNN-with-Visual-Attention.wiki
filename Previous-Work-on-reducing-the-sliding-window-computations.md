@@ -1,9 +1,8 @@
-<h1>Previous studies intending to reducing the computation time for image classification or object detection or object localization.</h1>
+<h3>Previous studies intending to reducing the computation time for image classification or object detection or object localization.</h3>
 
-# Paper: "Search for objects driven by context" tried:
-
-	--> Find the location of the object by understanding its class. For example, to detect cloud, it is understood that cloud is always
-			present at the top of a given scene. So the method will apply window to the upper region of the image. 
+> Paper: "Search for objects driven by context" tried:
+* Find the location of the object by understanding its class. For example, to detect cloud, it is understood that cloud is always present at
+the top of a given scene. So the method will apply window to the upper region of the image. 
 	--> To get to a definite location or area of the OI (object of Interest), prior window information is used. For example, if prior 
 			window finds the object as road, the next window will search for the object at a location above the prior window location.
 	--> To achieve this the a statistical relation between the position and appearance of windows in the training images to their relative 
