@@ -17,6 +17,7 @@ position wrt to the ground-truth is formed.
      windows. We greatly reduce the cost of these comparisons by embedding the descriptors in a lower-dimensional Hamming space.
 	
 **CONTEXT DRIVEN SEARCH:**
+
 	
 	
 			
